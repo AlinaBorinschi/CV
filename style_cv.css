@@ -1,0 +1,73 @@
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+    border-bottom: 5px solid #6e99c6;
+    flex: 1;
+    padding: 10px;
+    min-width: 200px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    margin: 50px;
+    max-width: 1400px;
+}
+
+.header img {
+    display: flex;
+    width: 150px;
+    height: 200px;
+    border: 3px ridge #333;
+    border-radius: 10px;
+    margin: 20px;
+
+}
+
+.header-text {
+    flex: 1;
+    padding: 10px;
+    min-width: 200px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    border-bottom: 5px solid #6e99c6;
+    margin: 50px;
+    max-width: 1400px;
+    text-align: center;
+}
+
+.education{
+    flex: 1;
+    padding: 10px;
+    min-width: 200px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    border-bottom: 5px solid #6e99c6;
+    margin: 50px;
+    max-width: 1400px;
+    text-align: center;
+}
+
+.experience{
+    flex: 1;
+    padding: 10px;
+    min-width: 200px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    border-bottom: 5px solid #6e99c6;
+    margin: 50px;
+    max-width: 1400px;
+    text-align: center;
+}
+
+.skills{
+    flex: 1;
+    padding: 10px;
+    min-width: 200px;
+    border-radius: 10px;
+    background-color: aliceblue;
+    border-bottom: 5px solid #6e99c6;
+    margin: 50px;
+    max-width: 1400px;
+    text-align: center;
+}
